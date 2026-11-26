@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Debati - Debate Coach</title>
+
+    <link rel="stylesheet"
+          href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1>Debate Coach</h1>
+            <p>Praktiko argumentimin në tri raunde</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="debate-container">
+
+            <!-- Tema dhe qëndrimi -->
+            <div class="debate-info">
+                <h2 id="debateTopic"></h2>
+                <p id="debatePosition"></p>
+            </div>
+
+            <!-- Progresi -->
+            <div class="round-progress">
+                <span id="roundNumber">
+                    Raundi 1 nga 3
+                </span>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- Titulli i raundit -->
+            <h2 id="roundTitle"></h2>
+
+            <p id="roundDescription"></p>
+
+            <!-- Mesazhi i kundërshtarit -->
+            <div class="ai-message">
+                <h3>Kundërshtari virtual</h3>
+                <p id="aiMessage"></p>
+            </div>
+
+            <!-- Përgjigjja e nxënësit -->
+            <div class="answer-section">
+
+                <label for="studentAnswer">
+                    Shkruaj argumentin tënd:
+                </label>
+
+                <textarea
+                    id="studentAnswer"
+                    rows="7"
+                    maxlength="2000"
+                    placeholder="Shkruaj përgjigjen këtu..."
+                ></textarea>
+
+                <p id="charCount">0 / 2000 karaktere</p>
+
+            </div>
+
+            <p id="errorMessage"
+               class="error-message"
+               role="alert"></p>
+
+            <!-- Butonat -->
+            <div class="debate-actions">
+
+                <a href="index.html"
+                   class="back-btn">
+                    Kthehu te temat
+                </a>
+
+                <button id="nextRoundBtn"
+                        class="start-btn"
+                        type="button">
+                    Raundi tjetër
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Debate Coach © 2026</p>
+    </footer>
+
+    <script src="assets/js/debate.js"></script>
+
+</body>
+</html>

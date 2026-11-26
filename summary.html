@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Përmbledhja - Debate Coach</title>
+
+    <link rel="stylesheet"
+          href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1>Debate Coach</h1>
+            <p>Raporti i debatit</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="summary-container">
+
+            <div class="summary-heading">
+                <h2>Debati përfundoi!</h2>
+                <p>
+                    Shiko përgjigjet dhe analizën
+                    demonstrative të debatit.
+                </p>
+            </div>
+
+            <!-- INFORMACIONET -->
+            <div class="summary-info">
+                <h3 id="summaryTopic"></h3>
+                <p id="summaryPosition"></p>
+                <p id="summaryDate"></p>
+            </div>
+
+            <!-- VLERËSIMI -->
+            <section class="score-section">
+                <h2>Raporti i argumentimit</h2>
+
+                <p class="score-note">
+                    Tregues demonstrativë bazuar
+                    në rregulla JavaScript.
+                    Nuk janë vlerësim nga AI.
+                </p>
+
+                <div class="score-grid">
+
+                    <div class="score-card">
+                        <h3 id="lengthScore">0/10</h3>
+                        <p>Zhvillimi i tekstit</p>
+                    </div>
+
+                    <div class="score-card">
+                        <h3 id="logicScore">0/10</h3>
+                        <p>Fjalët arsyetuese</p>
+                    </div>
+
+                    <div class="score-card">
+                        <h3 id="responseScore">0/10</h3>
+                        <p>Kundërpërgjigjja</p>
+                    </div>
+
+                    <div class="score-card">
+                        <h3 id="clarityScore">0/10</h3>
+                        <p>Struktura e tekstit</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- ARGUMENTET -->
+            <section class="answers-section">
+                <h2>Argumentet e tua</h2>
+                <div id="answersContainer"></div>
+            </section>
+
+            <!-- SUGJERIMET -->
+            <section class="feedback-section">
+                <h2>Sugjerime për përmirësim</h2>
+                <ul id="feedbackList"></ul>
+            </section>
+
+            <!-- BUTONAT -->
+            <div class="summary-actions">
+
+                <button id="downloadBtn"
+                        class="start-btn"
+                        type="button">
+                    Shkarko raportin
+                </button>
+
+                <a href="index.html"
+                   class="back-btn">
+                    Fillo debat të ri
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Debate Coach © 2026</p>
+    </footer>
+
+    <script src="assets/js/summary.js"></script>
+
+</body>
+</html>

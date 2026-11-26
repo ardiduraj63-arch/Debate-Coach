@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Debate Coach - Temat</title>
+
+    <link rel="stylesheet"
+          href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Debate Coach</h1>
+            <p>Ushtroni aftësitë tuaja në debat me AI</p>
+        </div>
+    </header>
+
+    <!-- Pjesa kryesore -->
+    <main class="container">
+
+        <section class="intro">
+            <h2>Zgjidh temën e debatit</h2>
+            <p>
+                Zgjidh një nga 8 temat dhe
+                përcakto qëndrimin tënd.
+            </p>
+        </section>
+
+        <!-- Temat krijohen me JavaScript -->
+        <section id="topicsContainer"
+                 class="topics-grid">
+        </section>
+
+        <!-- Qëndrimi -->
+        <section class="position-section">
+
+            <h2>Zgjidh qëndrimin tënd</h2>
+
+            <p id="selectedTopic">
+                Nuk është zgjedhur ende asnjë temë.
+            </p>
+
+            <div class="position-buttons">
+                <button id="proBtn"
+                        class="position-btn"
+                        type="button">
+                    PRO
+                </button>
+
+                <button id="conBtn"
+                        class="position-btn"
+                        type="button">
+                    KUNDËR
+                </button>
+            </div>
+
+            <button id="startBtn"
+                    class="start-btn"
+                    type="button"
+                    disabled>
+                Fillo Debatin
+            </button>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Debate Coach © 2026</p>
+    </footer>
+
+    <script src="assets/js/topics.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
