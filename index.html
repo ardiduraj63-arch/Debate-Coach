@@ -6,58 +6,122 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Debate Coach - Temat</title>
+    <title>Debate Coach | Faqja Kryesore</title>
 
     <link rel="stylesheet"
           href="assets/css/style.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <h1>Debate Coach</h1>
-            <p>Ushtroni aftësitë tuaja në debat me AI</p>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-content">
+
+            <a href="index.html" class="logo">
+                Debate Coach
+            </a>
+
+            <a href="#temat" class="nav-link">
+                Temat e debatit
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- FAQJA HYRESE -->
+    <header class="hero">
+        <div class="container hero-content">
+
+            <span class="hero-label">
+                Mëso • Argumento • Debato
+            </span>
+
+            <h1>
+                Përmirëso aftësitë e tua
+                në debat me AI
+            </h1>
+
+            <p>
+                Zgjidh një temë, mbro një qëndrim
+                dhe zhvillo një debat në tri raunde
+                me inteligjencën artificiale.
+            </p>
+
+            <button id="exploreBtn"
+                    class="hero-btn"
+                    type="button">
+                Fillo një debat
+            </button>
+
         </div>
     </header>
 
-    <!-- Pjesa kryesore -->
+    <!-- TEMAT -->
     <main class="container">
 
-        <section class="intro">
-            <h2>Zgjidh temën e debatit</h2>
-            <p>
-                Zgjidh një nga 8 temat dhe
-                përcakto qëndrimin tënd.
-            </p>
-        </section>
+        <section id="temat" class="topics-section">
 
-        <!-- Temat krijohen me JavaScript -->
-        <section id="topicsContainer"
+            <div class="section-heading">
+                <h2>Zgjidh temën e debatit</h2>
+                <p>
+                    Eksploro temat dhe zgjidh
+                    atë që të intereson më shumë.
+                </p>
+            </div>
+
+            <!-- Kartelat gjenerohen me JS -->
+            <div id="topicsContainer"
                  class="topics-grid">
+            </div>
+
         </section>
 
-        <!-- Qëndrimi -->
-        <section class="position-section">
+        <!-- DETAJET E TEMES -->
+        <section id="topicDetails"
+                 class="topic-details"
+                 tabindex="-1"
+                 hidden>
 
-            <h2>Zgjidh qëndrimin tënd</h2>
+            <button id="closeDetails"
+                    class="close-details"
+                    type="button"
+                    aria-label="Mbyll detajet">
+                ×
+            </button>
 
-            <p id="selectedTopic">
-                Nuk është zgjedhur ende asnjë temë.
-            </p>
+            <span id="detailCategory"
+                  class="category-badge"></span>
 
-            <div class="position-buttons">
+            <h2 id="detailTitle"></h2>
+
+            <p id="detailDescription"></p>
+
+            <h3>Zgjidh qëndrimin që do të mbrosh</h3>
+
+            <div class="stances-grid">
+
                 <button id="proBtn"
-                        class="position-btn"
-                        type="button">
-                    PRO
+                        class="stance-card"
+                        type="button"
+                        aria-pressed="false">
+
+                    <strong>PRO</strong>
+
+                    <span id="proDescription"></span>
+
                 </button>
 
                 <button id="conBtn"
-                        class="position-btn"
-                        type="button">
-                    KUNDËR
+                        class="stance-card"
+                        type="button"
+                        aria-pressed="false">
+
+                    <strong>KUNDËR</strong>
+
+                    <span id="conDescription"></span>
+
                 </button>
+
             </div>
 
             <button id="startBtn"
@@ -73,8 +137,10 @@
 
     </main>
 
-    <footer>
+    <!-- FOOTER -->
+    <footer class="site-footer">
         <p>Debate Coach © 2026</p>
+        <p>Projekti edukativ për ushtrimin e debatit</p>
     </footer>
 
     <script src="assets/js/topics.js"></script>
